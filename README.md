@@ -1,6 +1,6 @@
 # AWAVA website
 
-Public site for AWAVA, served at https://awava.hk/ by GitHub Pages. It is plain HTML, CSS and JavaScript, so there is nothing to install or build.
+Public site for AWAVA, served at https://awava.github.io/ by GitHub Pages. It is plain HTML, CSS and JavaScript, so there is nothing to install or build.
 
 ## Edit
 
@@ -18,16 +18,8 @@ Then open http://localhost:8765.
 
 ## Publish
 
-Pushing to `main` runs `.github/workflows/static.yml`, which deploys the `site` folder. In the repository settings, set **Pages > Source** to **GitHub Actions** and the custom domain to `awava.hk`.
+Pushing to `main` runs `.github/workflows/static.yml`, which deploys the `site` folder. In the repository settings, set **Pages > Source** to **GitHub Actions**.
 
-## DNS for awava.hk
+## Custom domain
 
-At the domain registrar, add these records:
-
-| Type | Name | Value |
-|---|---|---|
-| A | @ | 185.199.108.153 |
-| A | @ | 185.199.109.153 |
-| A | @ | 185.199.110.153 |
-| A | @ | 185.199.111.153 |
-| CNAME | www | the repository owner's `<name>.github.io` |
+The site has no custom domain. If you buy one later, set it under **Pages > Custom domain** and add the DNS records GitHub lists there.
