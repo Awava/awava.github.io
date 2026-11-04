@@ -137,6 +137,8 @@ h3 { font-size: 20px; line-height: 1.3; font-weight: 800; }
 .contact .eyebrow { color: var(--teal-bright); }
 .contact p:not(.eyebrow) { margin-top: 14px; max-width: 620px; color: rgba(255, 255, 255, .82); font-size: 18px; }
 
+.contact-links { display: grid; gap: 12px; }
+
 footer { padding-block: 28px; background: var(--deeper); border-top: 1px solid rgba(255, 255, 255, .14); color: rgba(255, 255, 255, .68); font-size: 14px; }
 .foot { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 24px; }
 
