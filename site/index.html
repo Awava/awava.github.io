@@ -3,277 +3,427 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>AWAVA | Hold your spot on the water</title>
-<meta name="description" content="AWAVA is building an add-on kit that brings GPS spot-lock, steering and active stabilisation to fishing kayaks, SUPs and small boats.">
+<title>AWAVA | Holds your spot. Keeps you steady.</title>
+<meta name="description" content="AWAVA is building a clamp-on kit that brings GPS spot-lock, active stabilisation and light electric propulsion to fishing kayaks, SUPs and small boats. Gold, ASMPT Technology Award 2026.">
 <link rel="canonical" href="https://awava.github.io/">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://awava.github.io/">
-<meta property="og:title" content="AWAVA | Hold your spot on the water">
-<meta property="og:description" content="An add-on kit bringing GPS spot-lock, steering and active stabilisation to fishing kayaks, SUPs and small boats.">
+<meta property="og:title" content="AWAVA | Holds your spot. Keeps you steady.">
+<meta property="og:description" content="A clamp-on kit bringing GPS spot-lock and active stabilisation to fishing kayaks, SUPs and small boats. Built at HKUST.">
 <meta property="og:image" content="https://awava.github.io/assets/og.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,700&family=Space+Grotesk:wght@500;600;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main"><span lang="en">Skip to content</span><span lang="zh-Hant">跳至內容</span></a>
 
-<header class="site-header">
-  <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="AWAVA"><img src="assets/logo-white.svg" alt="AWAVA" width="112" height="28"></a>
+<header class="site-header" id="header">
+  <div class="bar">
+    <a class="brand" href="#top" aria-label="AWAVA home"><img src="assets/logo-white.svg" alt="AWAVA" width="112" height="28"></a>
     <nav class="nav" aria-label="Main">
-      <a href="#how"><span lang="en">How it works</span><span lang="zh-Hant">產品功能</span></a>
-      <a href="#numbers"><span lang="en">Performance</span><span lang="zh-Hant">性能</span></a>
-      <a href="#progress"><span lang="en">Progress</span><span lang="zh-Hant">進度</span></a>
+      <a href="#product"><span lang="en">Product</span><span lang="zh-Hant">產品</span></a>
+      <a href="#performance"><span lang="en">Performance</span><span lang="zh-Hant">性能</span></a>
+      <a href="#record"><span lang="en">Track record</span><span lang="zh-Hant">里程碑</span></a>
       <a href="#team"><span lang="en">Team</span><span lang="zh-Hant">團隊</span></a>
       <a href="#contact"><span lang="en">Contact</span><span lang="zh-Hant">聯絡</span></a>
-      <button class="lang" id="lang-toggle" type="button">繁中</button>
     </nav>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="zh-Hant" lang="zh-Hant">中</button>
+      <button type="button" data-lang="en" lang="en">EN</button>
+    </div>
   </div>
 </header>
 
 <main id="main">
-  <div class="hero" id="top">
-    <div class="hero-media"><img src="assets/kit-render.jpg" alt="Concept render of the AWAVA kit clamped across a paddle board, with a thruster on each side" width="1388" height="776"></div>
+
+  <!-- Hero -->
+  <section class="hero" id="top">
+    <div class="hero-media"><img src="assets/kit-render.jpg" alt="Concept render of the AWAVA kit clamped across a paddle board, with a thruster on each side" width="1388" height="776" fetchpriority="high"></div>
     <div class="wrap hero-body">
-      <div class="hero-copy">
-        <p class="eyebrow"><span lang="en">Water sport tech, in development in Hong Kong</span><span lang="zh-Hant">水上運動科技，於香港研發中</span></p>
-        <h1><span lang="en">Hold your spot on the water.</span><span lang="zh-Hant">在水上，穩守你的釣點。</span></h1>
-        <p class="lead"><span lang="en">An add-on kit that brings GPS spot-lock, steering and active stabilisation to fishing kayaks, SUPs and small boats.</span><span lang="zh-Hant">一套加裝式套件，為釣魚獨木舟、槳板和小艇帶來 GPS 定點、轉向和主動穩定。</span></p>
-        <div class="actions">
-          <a class="btn btn-primary" href="#contact"><span lang="en">Follow our progress</span><span lang="zh-Hant">關注我們的進度</span></a>
-          <a class="btn btn-ghost" href="#how"><span lang="en">How it works</span><span lang="zh-Hant">了解產品</span></a>
-        </div>
+      <p class="kicker"><span lang="en">Water sport tech · Hong Kong</span><span lang="zh-Hant">水上運動科技 · 香港</span></p>
+      <h1>
+        <span lang="en">Holds your spot.<br><em>Keeps you steady.</em></span>
+        <span lang="zh-Hant">穩守釣點。<br><em>穩如平地。</em></span>
+      </h1>
+      <p class="lead"><span lang="en">A clamp-on kit that brings GPS spot-lock, active stabilisation and light electric propulsion to the fishing kayak, SUP or small boat you already own.</span><span lang="zh-Hant">一套夾裝式套件，為你現有的釣魚獨木舟、槳板或小艇加上 GPS 定點、主動穩定和輕量電動推進。</span></p>
+      <div class="actions">
+        <a class="btn btn-primary" href="#product"><span lang="en">See how it works</span><span lang="zh-Hant">了解產品</span> <span class="arrow" aria-hidden="true">→</span></a>
+        <a class="btn btn-ghost" href="#contact"><span lang="en">Become a tester</span><span lang="zh-Hant">成為測試用戶</span></a>
       </div>
     </div>
+    <a class="scroll-cue" href="#proof"><span lang="en">Scroll to explore</span><span lang="zh-Hant">向下瀏覽</span> <span aria-hidden="true">↓</span></a>
     <p class="caption-hero"><span lang="en">Concept render</span><span lang="zh-Hant">概念渲染圖</span></p>
-  </div>
+  </section>
 
-  <section id="problem">
-    <div class="wrap problem-grid">
-      <div>
-        <div class="section-head">
-          <p class="eyebrow"><span lang="en">The problem</span><span lang="zh-Hant">問題</span></p>
-          <h2><span lang="en">You find the fish. Then the wind moves you.</span><span lang="zh-Hant">找到魚了，風卻把你吹走。</span></h2>
-          <p><span lang="en">Small craft are easy to carry and launch, but wind and current quickly push them off the spot. So anglers improvise.</span><span lang="zh-Hant">小型船艇容易攜帶和下水，但風和水流很快就會把它們推離釣點，釣友只好自己想辦法。</span></p>
-        </div>
-        <ul class="workarounds">
-          <li><span lang="en">A brick on a rope as a brake</span><span lang="zh-Hant">用繩綁磚頭當「手剎」</span></li>
-          <li><span lang="en">The paddle as a steering wheel</span><span lang="zh-Hant">用船槳當「方向盤」</span></li>
-          <li><span lang="en">Thrusters that only push in a straight line</span><span lang="zh-Hant">推進器只能直線推進</span></li>
-          <li><span lang="en">Staying home when it gets windy</span><span lang="zh-Hant">風浪一大就不出門</span></li>
-        </ul>
+  <!-- Proof strip -->
+  <section class="proof-strip" id="proof" aria-label="Highlights">
+    <div class="wrap proof-grid">
+      <div class="proof-item">
+        <strong><span lang="en">Gold</span><span lang="zh-Hant">金獎</span></strong>
+        <span><span lang="en">ASMPT Technology Award 2026</span><span lang="zh-Hant">ASMPT 科技獎 2026</span></span>
       </div>
-      <aside class="survey">
-        <h3><span lang="en">What we heard from 14 SUP anglers</span><span lang="zh-Hant">我們訪問了 14 位槳板釣友</span></h3>
+      <div class="proof-item">
+        <strong>HK$100,000</strong>
+        <span><span lang="en">Young Engineer Scholarship</span><span lang="zh-Hant">青年工程師獎學金</span></span>
+      </div>
+      <div class="proof-item">
+        <strong>12</strong>
+        <span><span lang="en">nominated projects from six Hong Kong universities</span><span lang="zh-Hant">個入圍項目，來自六所香港大學</span></span>
+      </div>
+      <div class="proof-item">
+        <strong>~7 kg</strong>
+        <span><span lang="en">target kit weight, carried by one person</span><span lang="zh-Hant">目標套件重量，一人即可攜帶</span></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Problem -->
+  <section class="block" id="problem">
+    <div class="wrap split">
+      <p class="label"><span lang="en">The problem</span><span lang="zh-Hant">痛點</span></p>
+      <div class="split-main">
+        <h2><span lang="en">You find the fish. Then the wind moves you.</span><span lang="zh-Hant">找到魚了，風卻把你吹走。</span></h2>
+        <p class="intro"><span lang="en">Paddle craft are easy to carry and launch, but wind and current push them off the spot, and standing to cast feels shaky. So anglers improvise: a brick on a rope as a brake, the paddle as a steering wheel, or staying home when it gets windy.</span><span lang="zh-Hant">槳板和獨木舟容易攜帶和下水，但風和水流很快把船推離釣點，站立拋竿也不穩。釣友只好自己想辦法：用繩綁磚頭當「手剎」，用船槳當方向盤，風浪一大就乾脆不出門。</span></p>
+      </div>
+    </div>
+
+    <div class="wrap">
+      <ol class="journey">
+        <li><span class="n">01</span><b><span lang="en">Paddle out</span><span lang="zh-Hant">划出水面</span></b><span lang="en">“Perfect spot!”</span><span lang="zh-Hant">「好釣點！」</span></li>
+        <li><span class="n">02</span><b><span lang="en">Stand up to cast</span><span lang="zh-Hant">站立拋竿</span></b><span lang="en">“Steady… steady…”</span><span lang="zh-Hant">「穩住……穩住……」</span></li>
+        <li><span class="n">03</span><b><span lang="en">A fish bites</span><span lang="zh-Hant">魚上鈎</span></b><span lang="en">“Fish on! Whoa!”</span><span lang="zh-Hant">「中魚！哇！」</span></li>
+        <li><span class="n">04</span><b><span lang="en">Pushed off the spot</span><span lang="zh-Hant">被吹離釣點</span></b><span lang="en">“Where’s my spot?”</span><span lang="zh-Hant">「我的釣點呢？」</span></li>
+        <li><span class="n">05</span><b><span lang="en">Paddle back. Again.</span><span lang="zh-Hant">再划回去</span></b><span lang="en">More time fighting the board than fishing.</span><span lang="zh-Hant">對付船的時間比釣魚還多。</span></li>
+      </ol>
+    </div>
+
+    <div class="wrap voices-wrap">
+      <div class="survey">
+        <p class="label-sm"><span lang="en">What we heard from 14 SUP anglers</span><span lang="zh-Hant">14 位槳板釣友告訴我們</span></p>
         <ul>
           <li><strong>13<small>/14</small></strong><span><span lang="en">had problems with wind and current</span><span lang="zh-Hant">曾受風和水流困擾</span></span></li>
-          <li><strong>11<small>/14</small></strong><span><span lang="en">had drifted off their fishing spots</span><span lang="zh-Hant">曾漂離釣點</span></span></li>
+          <li><strong>11<small>/14</small></strong><span><span lang="en">had drifted off their fishing spot</span><span lang="zh-Hant">曾漂離釣點</span></span></li>
           <li><strong>11<small>/14</small></strong><span><span lang="en">had considered electric propulsion</span><span lang="zh-Hant">曾考慮電動推進</span></span></li>
-          <li><strong>8<small>/14</small></strong><span><span lang="en">were worried about the price</span><span lang="zh-Hant">擔心價格</span></span></li>
         </ul>
-        <p class="note"><span lang="en">AWAVA customer survey. This is a small early sample, and a wider survey covering kayak anglers is planned.</span><span lang="zh-Hant">AWAVA 用戶調查。這是早期小樣本，我們計劃擴大調查並涵蓋獨木舟釣友。</span></p>
-      </aside>
+        <p class="note"><span lang="en">AWAVA user research: 10+ in-depth interviews and threads across 5 platforms with 20,000+ views. A wider survey of kayak and SUP anglers is under way.</span><span lang="zh-Hant">AWAVA 用戶研究：10 多場深度訪談，以及 5 個平台上累計 20,000 多瀏覽的討論。更大規模的獨木舟和槳板釣友調查正在進行。</span></p>
+      </div>
+      <div class="quotes">
+        <blockquote>
+          <p><span lang="en">“Anchoring is a hassle, and with one anchor point the board keeps spinning.”</span><span lang="zh-Hant">「固定的時候就比較麻煩，而且只有一個固定點，槳板會團團轉。」</span></p>
+          <cite><span lang="en">Lure fishing creator, 100K followers</span><span lang="zh-Hant">路亞博主，10 萬粉絲</span></cite>
+        </blockquote>
+        <blockquote>
+          <p><span lang="en">“I wish someone made a lighter kit that’s easy to pack. Weight is my biggest worry every time.”</span><span lang="zh-Hant">「希望有人出更輕便、方便收納的套件。每次出發前最大的糾結就是重。」</span></p>
+          <cite><span lang="en">Fishing hobbyist</span><span lang="zh-Hant">釣魚愛好者</span></cite>
+        </blockquote>
+        <blockquote>
+          <p><span lang="en">“A GPS virtual anchor and active stabilisation could help fishers here, if it can handle our water.”</span><span lang="zh-Hant">「如果能應付這邊的水域，GPS 虛擬錨和主動穩定應該幫得到我們。」</span></p>
+          <cite><span lang="en">Water-sports athlete, Hawaii</span><span lang="zh-Hant">水上運動員，夏威夷</span></cite>
+        </blockquote>
+      </div>
     </div>
   </section>
 
-  <section id="how" class="white">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow"><span lang="en">How it works</span><span lang="zh-Hant">產品功能</span></p>
+  <!-- Product -->
+  <section class="block" id="product">
+    <div class="wrap split">
+      <p class="label"><span lang="en">The AWAVA kit</span><span lang="zh-Hant">AWAVA 套件</span></p>
+      <div class="split-main">
         <h2><span lang="en">One kit. Your boat stays where you want it.</span><span lang="zh-Hant">一套套件，讓船停在你想要的位置。</span></h2>
+        <p class="intro"><span lang="en">Light enough to carry alone, smart enough to hold the spot and steady the board. Nothing else in its weight class does both.</span><span lang="zh-Hant">輕得一個人就能帶走，又聰明得能守住釣點、穩住船身。同重量級中，沒有其他產品能兩者兼備。</span></p>
       </div>
-      <div class="features">
-        <article class="feature">
-          <p class="tag"><span lang="en">Virtual anchor</span><span lang="zh-Hant">虛擬錨</span></p>
+    </div>
+    <div class="wrap cards">
+      <article class="card">
+        <img src="assets/kit-render.jpg" alt="" loading="lazy" width="1388" height="776" style="object-position:70% 70%">
+        <div class="card-body">
+          <p class="card-tag">01 · <span lang="en">Virtual anchor</span><span lang="zh-Hant">虛擬錨</span></p>
           <h3><span lang="en">Holds your position</span><span lang="zh-Hant">自動守住位置</span></h3>
-          <p><span lang="en">GPS and motion sensors track where you are, and the thrusters correct for wind and current. No anchor to drop or haul back.</span><span lang="zh-Hant">GPS 和動態感測器追蹤你的位置，推進器自動抵消風和水流，不用下錨和收錨。</span></p>
-        </article>
-        <article class="feature">
-          <p class="tag"><span lang="en">Active stabilisation</span><span lang="zh-Hant">主動穩定</span></p>
+          <p><span lang="en">GPS and motion sensors track where you are, and the thrusters correct for wind and current. No anchor to drop or haul back.</span><span lang="zh-Hant">GPS 和動態感測器追蹤位置，推進器自動抵消風和水流，不用下錨收錨。</span></p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/test-pool-2.jpg" alt="" loading="lazy" width="357" height="639">
+        <div class="card-body">
+          <p class="card-tag">02 · <span lang="en">Active stabilisation</span><span lang="zh-Hant">主動穩定</span></p>
           <h3><span lang="en">Steadier when you stand to cast</span><span lang="zh-Hant">站立拋竿更穩</span></h3>
-          <p><span lang="en">Dual IMU sensors and a feed-forward and PID controller make continuous micro-adjustments against rider movement and waves.</span><span lang="zh-Hant">雙 IMU 感測器配合前饋與 PID 控制，持續作出微調，抵消人體動作和波浪。</span></p>
-        </article>
-        <article class="feature">
-          <p class="tag"><span lang="en">Thrust vectoring</span><span lang="zh-Hant">推力矢量</span></p>
+          <p><span lang="en">Dual motion sensors read every lean and wave, and the thrusters push back in milliseconds to keep the board level.</span><span lang="zh-Hant">雙動態感測器讀取每一下傾側和波浪，推進器在毫秒內反推，保持船身平穩。</span></p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/award-thruster.jpg" alt="" loading="lazy" width="800" height="532">
+        <div class="card-body">
+          <p class="card-tag">03 · <span lang="en">Thrust vectoring</span><span lang="zh-Hant">推力矢量</span></p>
           <h3><span lang="en">Steer without the paddle</span><span lang="zh-Hant">不用船槳也能轉向</span></h3>
-          <p><span lang="en">Steerable thrusters and motion-sensing control free up your hands, and the app tunes thrust and balance to suit you and the conditions.</span><span lang="zh-Hant">可轉向推進器和體感控制騰出你的雙手，並可用 App 按個人和水況調校推力與平衡。</span></p>
-        </article>
-        <article class="feature">
-          <p class="tag"><span lang="en">Universal mount</span><span lang="zh-Hant">通用安裝</span></p>
-          <h3><span lang="en">Clip, tap, go</span><span lang="zh-Hant">一夾、一按、出發</span></h3>
-          <p><span lang="en">A clamp-on modular design retrofits to the boat you already own, with no drilling, and comes off again when you are done.</span><span lang="zh-Hant">夾裝式模組設計，可直接加裝在你現有的船上，無需鑽孔，用完即可拆下。</span></p>
-        </article>
-      </div>
-      <p class="note"><span lang="en">Safety is built in, with a kill-switch lanyard, tilt cut-off and fail-safe behaviour.</span><span lang="zh-Hant">內置安全設計，包括緊急斷電繫繩、傾斜斷電和故障保護。</span></p>
+          <p><span lang="en">Two steerable thrusters and lean-to-turn control free both hands for the rod. The app tunes thrust and balance to you.</span><span lang="zh-Hant">兩個可轉向推進器配合傾身轉向，雙手留給魚竿；App 可按個人調校推力與平衡。</span></p>
+        </div>
+      </article>
+      <article class="card">
+        <img src="assets/award-board.jpg" alt="" loading="lazy" width="800" height="598">
+        <div class="card-body">
+          <p class="card-tag">04 · <span lang="en">Universal mount</span><span lang="zh-Hant">通用安裝</span></p>
+          <h3><span lang="en">Clip. Tap. Go.</span><span lang="zh-Hant">一夾、一按、出發。</span></h3>
+          <p><span lang="en">A clamp-on modular design fits the board or kayak you already own. No drilling, and it comes off when you are done.</span><span lang="zh-Hant">夾裝式模組設計，直接裝在你現有的槳板或獨木舟上，無需鑽孔，用完即拆。</span></p>
+        </div>
+      </article>
     </div>
-  </section>
-
-  <section id="boats">
     <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow"><span lang="en">Who it is for</span><span lang="zh-Hant">適用對象</span></p>
-        <h2><span lang="en">Anglers who already have a boat and want to stay on the spot.</span><span lang="zh-Hant">已經有船、想穩守釣點的釣友。</span></h2>
-      </div>
-      <div class="boats">
-        <div class="boat">
-          <h3><span lang="en">Fishing kayaks</span><span lang="zh-Hant">釣魚獨木舟</span></h3>
-          <p><span lang="en">Light spot-lock and steering, so you can fish rather than paddle.</span><span lang="zh-Hant">輕便定點和轉向，讓你專心釣魚，不用一直划槳。</span></p>
-        </div>
-        <div class="boat">
-          <h3><span lang="en">SUPs</span><span lang="zh-Hant">槳板</span></h3>
-          <p><span lang="en">Stabilisation and position hold, for standing and casting with confidence.</span><span lang="zh-Hant">主動穩定加定點，站立拋竿更有信心。</span></p>
-        </div>
-        <div class="boat">
-          <h3><span lang="en">Small boats</span><span lang="zh-Hant">小艇</span></h3>
-          <p><span lang="en">An easy way to add GPS positioning to a small lure boat or inflatable.</span><span lang="zh-Hant">為小型路亞艇或橡皮艇輕鬆加上 GPS 定位。</span></p>
-        </div>
+      <div class="callout">
+        <span class="callout-tag"><span lang="en">Safety first</span><span lang="zh-Hant">安全優先</span></span>
+        <p><span lang="en">Kill-switch lanyard, tilt cut-off and fail-safe behaviour: the thrusters stop on a fall or a lost link.</span><span lang="zh-Hant">緊急斷電繫繩、傾斜斷電和故障保護：落水或斷開連接時，推進器會自動停止。</span></p>
       </div>
     </div>
   </section>
 
-  <section id="numbers" class="numbers">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow"><span lang="en">Performance</span><span lang="zh-Hant">性能</span></p>
+  <!-- Performance -->
+  <section class="block block-alt" id="performance">
+    <div class="wrap split">
+      <p class="label"><span lang="en">Performance</span><span lang="zh-Hant">性能</span></p>
+      <div class="split-main">
         <h2><span lang="en">Built to react before you notice.</span><span lang="zh-Hant">在你察覺之前，已經作出反應。</span></h2>
-        <p><span lang="en">Our current development figures for stability and response.</span><span lang="zh-Hant">目前研發階段的穩定性和反應數據。</span></p>
       </div>
+    </div>
+    <div class="wrap">
       <ul class="perf">
-        <li><strong>±10° → &lt;±4°</strong><span><span lang="en">Roll caused by rider movement</span><span lang="zh-Hant">人體動作造成的側傾</span></span></li>
-        <li><strong>±5° → &lt;±2°</strong><span><span lang="en">Roll caused by waves</span><span lang="zh-Hant">波浪造成的側傾</span></span></li>
-        <li><strong>3 ms / &lt;14 ms</strong><span><span lang="en">From detecting a tilt to the thrusters responding, then to correction force taking effect</span><span lang="zh-Hant">偵測到傾斜後推進器介入，以及修正力生效的時間</span></span></li>
+        <li><strong>±10° → &lt;±4°</strong><span><span lang="en">Roll from rider movement</span><span lang="zh-Hant">人體動作造成的側傾</span></span></li>
+        <li><strong>±5° → &lt;±2°</strong><span><span lang="en">Roll from waves</span><span lang="zh-Hant">波浪造成的側傾</span></span></li>
+        <li><strong>&lt;14 ms</strong><span><span lang="en">From detecting a tilt to correction force taking effect</span><span lang="zh-Hant">由偵測到傾斜至修正力生效</span></span></li>
       </ul>
       <dl class="specs">
-        <div><dt><span lang="en">System voltage</span><span lang="zh-Hant">系統電壓</span></dt><dd>48 V</dd></div>
-        <div><dt><span lang="en">Max. thrust</span><span lang="zh-Hant">最大推力</span></dt><dd>30 kg</dd></div>
-        <div><dt><span lang="en">Max. power</span><span lang="zh-Hant">最大功率</span></dt><dd>4,000 W</dd></div>
-        <div><dt><span lang="en">Battery</span><span lang="zh-Hant">電池容量</span></dt><dd>~720 Wh</dd></div>
+        <div><dt><span lang="en">Kit weight</span><span lang="zh-Hant">套件重量</span></dt><dd>~7 kg</dd></div>
+        <div><dt><span lang="en">Spot-lock</span><span lang="zh-Hant">定點精度</span></dt><dd>GPS + IMU</dd></div>
+        <div><dt><span lang="en">Waterproofing</span><span lang="zh-Hant">防水</span></dt><dd>IP67</dd></div>
+        <div><dt><span lang="en">Target price</span><span lang="zh-Hant">目標售價</span></dt><dd>US$999–1,299</dd></div>
       </dl>
       <p class="note"><span lang="en">Development figures from current testing and design targets. They are still being calibrated, and production specifications are not final.</span><span lang="zh-Hant">數據來自目前測試和設計目標，仍在校準中，量產規格尚未確定。</span></p>
     </div>
   </section>
 
-  <section id="progress">
-    <div class="wrap progress-grid">
-      <div>
-        <div class="section-head">
-          <p class="eyebrow"><span lang="en">Progress</span><span lang="zh-Hant">進度</span></p>
-          <h2><span lang="en">Where we are</span><span lang="zh-Hant">目前進度</span></h2>
-          <p><span lang="en">The kit is in development and not on sale yet.</span><span lang="zh-Hant">套件仍在研發中，尚未發售。</span></p>
-        </div>
-        <ol class="timeline">
-          <li>
-            <p class="when"><span lang="en">August 2026</span><span lang="zh-Hant">2026 年 8 月</span></p>
-            <h3><span lang="en">Problem research</span><span lang="zh-Hant">問題研究</span></h3>
-            <p><span lang="en">Mapped a full fishing day on the water and studied the DIY setups anglers build for themselves.</span><span lang="zh-Hant">梳理水上釣魚一整天的流程，研究釣友自製的 DIY 方案。</span></p>
-          </li>
-          <li>
-            <p class="when"><span lang="en">September 2026</span><span lang="zh-Hant">2026 年 9 月</span></p>
-            <h3><span lang="en">Market validation</span><span lang="zh-Hant">市場驗證</span></h3>
-            <p><span lang="en">Compared light thrusters with marine GPS anchor systems, and widened our focus from SUPs to kayaks.</span><span lang="zh-Hant">比較輕量推進器和船用 GPS 錨系統，並把目標由槳板擴展至獨木舟。</span></p>
-          </li>
-          <li>
-            <p class="when"><span lang="en">October 2026</span><span lang="zh-Hant">2026 年 10 月</span></p>
-            <h3><span lang="en">System design</span><span lang="zh-Hant">系統設計</span></h3>
-            <p><span lang="en">Worked through control, drive, motor, battery, waterproofing and cooling as one system.</span><span lang="zh-Hant">整合控制、傳動、電機、電池、防水和散熱的系統方案。</span></p>
-          </li>
-          <li>
-            <p class="when"><span lang="en">Now</span><span lang="zh-Hant">現在</span></p>
-            <h3><span lang="en">Kit design and user interviews</span><span lang="zh-Hant">套件設計和用戶訪談</span></h3>
-            <p><span lang="en">Designing the 48 V kit and its mounts, and talking to anglers about what they need.</span><span lang="zh-Hant">設計 48 V 套件及其安裝結構，並向釣友了解他們的需要。</span></p>
-          </li>
-        </ol>
+  <!-- Track record -->
+  <section class="block" id="record">
+    <div class="wrap split">
+      <p class="label"><span lang="en">Track record</span><span lang="zh-Hant">里程碑</span></p>
+      <div class="split-main">
+        <h2><span lang="en">From the test pool to the award stage.</span><span lang="zh-Hant">由測試水池，走到頒獎台。</span></h2>
+        <p class="intro"><span lang="en">Recognition, programmes and testing so far.</span><span lang="zh-Hant">目前的獎項、計劃和測試。</span></p>
       </div>
-      <div>
-        <figure class="proof">
-          <img src="assets/prototype.jpg" alt="A team member testing an early prototype on an inflatable paddle board at sea" width="378" height="226" loading="lazy">
-          <figcaption><span lang="en">Testing an early prototype on open water.</span><span lang="zh-Hant">在開放水域測試早期原型。</span></figcaption>
-        </figure>
-        <p class="award">
-          <strong><span lang="en">Gold, ASMPT Technology Award 2026</span><span lang="zh-Hant">ASMPT 科技獎 2026 金獎</span></strong>
-          <span><span lang="en">Awarded July 2026</span><span lang="zh-Hant">2026 年 7 月獲頒</span></span>
-        </p>
+    </div>
+    <div class="wrap">
+      <div class="accordion" id="accordion">
+        <button class="acc-item is-open" type="button" aria-expanded="true">
+          <img src="assets/award-ceremony.jpg" alt="The AWAVA team holding the HK$100,000 ASMPT Technology Award cheque on stage" loading="lazy" width="800" height="532">
+          <span class="acc-short"><span lang="en">ASMPT Technology Award · Gold</span><span lang="zh-Hant">ASMPT 科技獎 · 金獎</span></span>
+          <span class="acc-body">
+            <span class="acc-date">Jul 2026</span>
+            <span class="acc-title"><span lang="en">Gold, ASMPT Technology Award 2026</span><span lang="zh-Hant">ASMPT 科技獎 2026 金獎</span></span>
+            <span class="acc-text"><span lang="en">Chosen from 12 nominated final-year projects from CityU, CUHK, HKBU, HKU, HKUST and PolyU, with a HK$100,000 Young Engineer Scholarship. Reported by the HKUST School of Engineering.</span><span lang="zh-Hant">從城大、中大、浸大、港大、科大和理大 12 個入圍畢業專題中脫穎而出，獲頒港幣 100,000 元青年工程師獎學金。香港科技大學工學院報道。</span></span>
+          </span>
+        </button>
+        <button class="acc-item" type="button" aria-expanded="false">
+          <img src="assets/award-board.jpg" alt="The AWAVA prototype board on display at the award ceremony" loading="lazy" width="800" height="598">
+          <span class="acc-short"><span lang="en">Prototype on show</span><span lang="zh-Hant">原型展示</span></span>
+          <span class="acc-body">
+            <span class="acc-date">Jul 2026</span>
+            <span class="acc-title"><span lang="en">Prototype on show</span><span lang="zh-Hant">原型展示</span></span>
+            <span class="acc-text"><span lang="en">The working prototype board displayed at the ASMPT award ceremony.</span><span lang="zh-Hant">可運作的原型槳板在 ASMPT 頒獎典禮上展出。</span></span>
+          </span>
+        </button>
+        <button class="acc-item" type="button" aria-expanded="false">
+          <img src="assets/test-night-harbour.jpg" alt="A team member standing on the prototype board on the water at night" loading="lazy" width="1209" height="639">
+          <span class="acc-short"><span lang="en">Sea trials</span><span lang="zh-Hant">海上測試</span></span>
+          <span class="acc-body">
+            <span class="acc-date">2026</span>
+            <span class="acc-title"><span lang="en">Sea trials</span><span lang="zh-Hant">海上測試</span></span>
+            <span class="acc-text"><span lang="en">Standing tests on open water in Hong Kong, day and night.</span><span lang="zh-Hant">在香港開放水域進行日間和夜間站立測試。</span></span>
+          </span>
+        </button>
+        <button class="acc-item" type="button" aria-expanded="false">
+          <img src="assets/test-pool-1.jpg" alt="A tester standing on the prototype board in a test pool" loading="lazy" width="358" height="639">
+          <span class="acc-short"><span lang="en">Pool tests</span><span lang="zh-Hant">水池測試</span></span>
+          <span class="acc-body">
+            <span class="acc-date">2026</span>
+            <span class="acc-title"><span lang="en">Pool tests</span><span lang="zh-Hant">水池測試</span></span>
+            <span class="acc-text"><span lang="en">Balance and thruster tests with testers in a controlled pool.</span><span lang="zh-Hant">在可控水池中與測試者進行平衡和推進測試。</span></span>
+          </span>
+        </button>
+        <button class="acc-item" type="button" aria-expanded="false">
+          <img src="assets/prototype.jpg" alt="A team member testing an early prototype on an inflatable paddle board at sea" loading="lazy" width="378" height="226">
+          <span class="acc-short"><span lang="en">HKUST Univenture</span><span lang="zh-Hant">科大 Univenture</span></span>
+          <span class="acc-body">
+            <span class="acc-date">Dec 2026</span>
+            <span class="acc-title"><span lang="en">Final pitch, HKUST Univenture</span><span lang="zh-Hant">科大 Univenture 決賽路演</span></span>
+            <span class="acc-text"><span lang="en">Pitched the kit, market and business model at the Univenture final.</span><span lang="zh-Hant">在 Univenture 決賽介紹產品、市場和商業模式。</span></span>
+          </span>
+        </button>
+        <button class="acc-item" type="button" aria-expanded="false">
+          <img src="assets/test-night-open.jpg" alt="The prototype board moving across open water at night" loading="lazy" width="797" height="420">
+          <span class="acc-short"><span lang="en">InnoX programme</span><span lang="zh-Hant">InnoX 計劃</span></span>
+          <span class="acc-body">
+            <span class="acc-date">Nov – Dec 2026</span>
+            <span class="acc-title"><span lang="en">InnoX progress reviews</span><span lang="zh-Hant">InnoX 進度匯報</span></span>
+            <span class="acc-text"><span lang="en">Monthly reviews of US market research, competitor mapping and the product direction.</span><span lang="zh-Hant">每月匯報美國市場調研、競品分析和產品方向。</span></span>
+          </span>
+        </button>
       </div>
     </div>
   </section>
 
-  <section id="market" class="white">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow"><span lang="en">The opportunity</span><span lang="zh-Hant">市場機會</span></p>
-        <h2><span lang="en">Millions of anglers already fish from small craft, or could.</span><span lang="zh-Hant">數以百萬計的釣友已在小型船艇上垂釣，或有潛力這樣做。</span></h2>
+  <!-- Market -->
+  <section class="block block-alt" id="market">
+    <div class="wrap split">
+      <p class="label"><span lang="en">The opportunity</span><span lang="zh-Hant">市場機會</span></p>
+      <div class="split-main">
+        <h2><span lang="en">Millions already fish from small craft.</span><span lang="zh-Hant">數以百萬計的釣友已在小型船艇上垂釣。</span></h2>
       </div>
+    </div>
+    <div class="wrap">
       <ul class="market">
         <li>
-          <strong><span lang="en">4.0 million</span><span lang="zh-Hant">400 萬</span></strong>
-          <span><span lang="en">kayak anglers in the US, about 7% of all US anglers</span><span lang="zh-Hant">美國獨木舟釣友，約佔全美釣魚人口 7%</span></span>
-          <cite>RBFF, 2023</cite>
+          <strong><span lang="en">57.7M</span><span lang="zh-Hant">5,770 萬</span></strong>
+          <span><span lang="en">people went fishing in the US in 2023</span><span lang="zh-Hant">2023 年美國釣魚人數</span></span>
+          <cite>RBFF / Outdoor Foundation, 2024</cite>
         </li>
         <li>
-          <strong><span lang="en">140–150 million</span><span lang="zh-Hant">1.4–1.5 億</span></strong>
-          <span><span lang="en">anglers in China, most of whom fish from the shore today</span><span lang="zh-Hant">中國釣魚愛好者，目前大多在岸上垂釣</span></span>
-          <cite><span lang="en">China Fishing Association; General Administration of Sport outdoor report, 2024</span><span lang="zh-Hant">中國釣魚協會；國家體育總局戶外報告，2024</span></cite>
+          <strong><span lang="en">4.0M</span><span lang="zh-Hant">400 萬</span></strong>
+          <span><span lang="en">US kayak anglers, about 7% of all anglers</span><span lang="zh-Hant">美國獨木舟釣友，約佔全部釣友 7%</span></span>
+          <cite>RBFF / Outdoor Foundation, 2024</cite>
+        </li>
+        <li>
+          <strong><span lang="en">140–150M</span><span lang="zh-Hant">1.4–1.5 億</span></strong>
+          <span><span lang="en">anglers in China, most still fishing from the shore</span><span lang="zh-Hant">中國釣魚愛好者，大多仍在岸上垂釣</span></span>
+          <cite><span lang="en">China Fishing Association; General Administration of Sport, 2024</span><span lang="zh-Hant">中國釣魚協會；國家體育總局，2024</span></cite>
         </li>
       </ul>
     </div>
   </section>
 
-  <section id="team">
-    <div class="wrap">
-      <div class="section-head">
-        <p class="eyebrow"><span lang="en">Team</span><span lang="zh-Hant">團隊</span></p>
+  <!-- Team -->
+  <section class="block" id="team">
+    <div class="wrap split">
+      <p class="label"><span lang="en">Team</span><span lang="zh-Hant">團隊</span></p>
+      <div class="split-main">
         <h2><span lang="en">Built at HKUST.</span><span lang="zh-Hant">誕生於香港科技大學。</span></h2>
-        <p><span lang="en">AWAVA started as a final-year project at the Hong Kong University of Science and Technology.</span><span lang="zh-Hant">AWAVA 源於香港科技大學的畢業專題項目。</span></p>
+        <p class="intro"><span lang="en">AWAVA started as a final-year project in HKUST’s Division of Integrative Systems and Design. The team combines hardware, mechanical, software and business experience.</span><span lang="zh-Hant">AWAVA 源於香港科技大學綜合系統與設計學部的畢業專題，團隊結合硬件、機械、軟件和商業經驗。</span></p>
       </div>
+    </div>
+    <div class="wrap">
       <ul class="team">
-        <li>
-          <h3>Max Yau</h3>
-          <p class="zh-name">邱希聰</p>
-          <p><span lang="en">Hardware, design, marketing and branding</span><span lang="zh-Hant">硬件開發、設計、市場推廣及品牌</span></p>
+        <li class="member">
+          <img src="assets/team-max.jpg" alt="Max Yau" width="199" height="199" loading="lazy">
+          <h3>Max Yau <span class="zh-name">邱希聰</span></h3>
+          <p class="role"><span lang="en">Hardware development, design, marketing and branding</span><span lang="zh-Hant">硬件開發、設計、市場推廣及品牌</span></p>
+          <ul class="tags"><li>HKUST ISD</li><li>Aalto University</li><li>Metropolia</li><li>Xiaomi</li></ul>
         </li>
-        <li>
-          <h3>Adam Wei</h3>
-          <p class="zh-name">魏泱</p>
-          <p><span lang="en">Mechanical development and coordination</span><span lang="zh-Hant">機械開發及項目統籌</span></p>
+        <li class="member">
+          <img src="assets/team-adam.jpg" alt="Adam Wei" width="150" height="150" loading="lazy">
+          <h3>Adam Wei <span class="zh-name">魏泱</span></h3>
+          <p class="role"><span lang="en">Mechanical development and coordination</span><span lang="zh-Hant">機械開發及項目統籌</span></p>
+          <ul class="tags"><li>HKUST ISD</li><li>NUS</li><li>Xiaomi</li><li>Baidu</li></ul>
         </li>
-        <li>
-          <h3>Tony Shen</h3>
-          <p class="zh-name">沈禹茗</p>
-          <p><span lang="en">Software development and product management</span><span lang="zh-Hant">軟件開發及產品管理</span></p>
+        <li class="member">
+          <img src="assets/team-tony.jpg" alt="Tony Shen" width="199" height="199" loading="lazy">
+          <h3>Tony Shen <span class="zh-name">沈禹茗</span></h3>
+          <p class="role"><span lang="en">Software development and product management</span><span lang="zh-Hant">軟件開發及產品管理</span></p>
+          <ul class="tags"><li>HKUST ISD</li><li>HKU</li><li>NUS</li><li>Microsoft</li><li>Neusoft</li></ul>
         </li>
-        <li>
+        <li class="member">
+          <img src="assets/team-danyal.jpg" alt="Danyal Khan" width="150" height="150" loading="lazy">
           <h3>Danyal Khan</h3>
-          <p class="zh-name">&nbsp;</p>
-          <p><span lang="en">Software, AI and business</span><span lang="zh-Hant">軟件、人工智能及商業</span></p>
+          <p class="role"><span lang="en">Software and AI, client services, marketing and business</span><span lang="zh-Hant">軟件及人工智能、客戶服務、市場及商業</span></p>
+          <ul class="tags"><li>HKUST T&amp;M</li><li>Warwick</li><li>Drexel</li><li>3forge</li><li>AlphaSights</li></ul>
         </li>
       </ul>
+
+      <div class="mentors">
+        <div>
+          <p class="label-sm"><span lang="en">Supervisors</span><span lang="zh-Hant">指導老師</span></p>
+          <ul>
+            <li><b>Prof. TSUI Chi-Ying</b></li>
+            <li><b>Dr. Jac Ka Lok LEUNG</b><span><span lang="en">System design, entrepreneurship</span><span lang="zh-Hant">系統設計、創業</span></span></li>
+          </ul>
+        </div>
+        <div>
+          <p class="label-sm"><span lang="en">Advisors</span><span lang="zh-Hant">顧問</span></p>
+          <ul>
+            <li><b>Rob SCHARFF</b><span><span lang="en">Rapid prototyping, mechanical design</span><span lang="zh-Hant">快速原型、機械設計</span></span></li>
+            <li><b>Wenqi HU</b><span><span lang="en">Control theory, underwater robots</span><span lang="zh-Hant">控制理論、水下機器人</span></span></li>
+            <li><b>Peng ZHOU</b><span><span lang="en">Fluid dynamics</span><span lang="zh-Hant">流體力學</span></span></li>
+            <li><b>Xiaofan LI</b><span><span lang="en">Ocean energy, HKU Mechanical Engineering</span><span lang="zh-Hant">海洋能源，港大機械工程系</span></span></li>
+          </ul>
+        </div>
+      </div>
     </div>
   </section>
 
-  <section id="contact" class="contact">
-    <div class="wrap contact-inner">
-      <div>
-        <p class="eyebrow"><span lang="en">Contact</span><span lang="zh-Hant">聯絡我們</span></p>
-        <h2><span lang="en">Fish from a kayak, SUP or small boat?</span><span lang="zh-Hant">你在獨木舟、槳板或小艇上釣魚嗎？</span></h2>
-        <p><span lang="en">Tell us what you fish from and what you would want from a kit. We read every message, and we would love to hear from testers, partners and investors too.</span><span lang="zh-Hant">告訴我們你用甚麼船、對套件有甚麼期望。每封訊息我們都會細閱，也歡迎測試者、合作夥伴和投資者聯絡我們。</span></p>
+  <!-- Network -->
+  <section class="block block-alt network" id="network">
+    <div class="wrap">
+      <p class="label center"><span lang="en">Supporting network</span><span lang="zh-Hant">支持網絡</span></p>
+      <h2 class="center"><span lang="en">Programmes &amp; recognition</span><span lang="zh-Hant">計劃與獎項</span></h2>
+      <ul class="logos">
+        <li><b>ASMPT</b><span><span lang="en">Technology Award 2026 · Gold</span><span lang="zh-Hant">科技獎 2026 · 金獎</span></span></li>
+        <li><b>HKUST</b><span><span lang="en">School of Engineering</span><span lang="zh-Hant">工學院</span></span></li>
+        <li><b>HKUST ISD</b><span><span lang="en">Integrative Systems and Design</span><span lang="zh-Hant">綜合系統與設計學部</span></span></li>
+        <li><b>Univenture</b><span><span lang="en">HKUST venture programme</span><span lang="zh-Hant">科大創業計劃</span></span></li>
+        <li><b>InnoX</b><span><span lang="en">Progress reviews</span><span lang="zh-Hant">進度匯報</span></span></li>
+      </ul>
+      <div class="partner-cta">
+        <p><span lang="en">Retailers, guides, rental clubs and investors: we would like to hear from you.</span><span lang="zh-Hant">零售商、釣魚嚮導、租賃會所和投資者，歡迎與我們聯絡。</span></p>
+        <a class="btn btn-outline" href="mailto:awava.hk@gmail.com?subject=AWAVA%20partnership"><span lang="en">Partner with us</span><span lang="zh-Hant">合作洽談</span> <span class="arrow" aria-hidden="true">→</span></a>
       </div>
-      <div class="contact-links">
-        <a class="btn btn-primary" href="mailto:awava.hk@gmail.com?subject=AWAVA%20kit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg><span>awava.hk@gmail.com</span></a>
-        <a class="btn btn-ghost" href="https://www.instagram.com/awava.hk/" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.4" cy="6.6" r="1.35" fill="currentColor"/></svg><span>@awava.hk</span></a>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="block contact" id="contact">
+    <div class="wrap split">
+      <p class="label"><span lang="en">Contact</span><span lang="zh-Hant">聯絡我們</span></p>
+      <div class="split-main">
+        <h2><span lang="en">Fish from a kayak, SUP or small boat?</span><span lang="zh-Hant">你在獨木舟、槳板或小艇上釣魚嗎？</span></h2>
+        <p class="intro"><span lang="en">Tell us what you fish from and what you would want from a kit. We read every message, and we would love to hear from testers, partners and investors.</span><span lang="zh-Hant">告訴我們你用甚麼船、對套件有甚麼期望。每封訊息我們都會細閱，也歡迎測試者、合作夥伴和投資者聯絡。</span></p>
+        <div class="actions">
+          <a class="btn btn-primary" href="mailto:awava.hk@gmail.com?subject=AWAVA%20kit"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M24 5.457v13.909c0 .904-.732 1.636-1.636 1.636h-3.819V11.73L12 16.64l-6.545-4.91v9.273H1.636A1.636 1.636 0 0 1 0 19.366V5.457c0-2.023 2.309-3.178 3.927-1.964L5.455 4.64 12 9.548l6.545-4.91 1.528-1.145C21.69 2.28 24 3.434 24 5.457z"/></svg><span>awava.hk@gmail.com</span></a>
+          <a class="btn btn-ghost" href="https://www.instagram.com/awava.hk/" target="_blank" rel="noopener noreferrer"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.4" cy="6.6" r="1.35" fill="currentColor"/></svg><span>@awava.hk</span></a>
+        </div>
       </div>
     </div>
   </section>
 </main>
 
-<footer>
-  <div class="wrap foot">
-    <span>© <span id="year">2026</span> AWAVA</span>
-    <a href="https://www.instagram.com/awava.hk/" target="_blank" rel="noopener noreferrer" class="foot-link"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2.2"/><circle cx="17.4" cy="6.6" r="1.35" fill="currentColor"/></svg><span>Instagram</span></a>
-    <span><span lang="en">Hong Kong</span><span lang="zh-Hant">香港</span></span>
+<footer class="footer">
+  <div class="wrap foot-grid">
+    <div>
+      <p class="foot-label"><span lang="en">Product</span><span lang="zh-Hant">產品</span></p>
+      <a href="#product"><span lang="en">The AWAVA kit</span><span lang="zh-Hant">AWAVA 套件</span></a>
+      <a href="#performance"><span lang="en">Performance</span><span lang="zh-Hant">性能</span></a>
+      <a href="#problem"><span lang="en">Why it matters</span><span lang="zh-Hant">為甚麼需要</span></a>
+    </div>
+    <div>
+      <p class="foot-label"><span lang="en">Explore</span><span lang="zh-Hant">探索</span></p>
+      <a href="#record"><span lang="en">Track record</span><span lang="zh-Hant">里程碑</span></a>
+      <a href="#team"><span lang="en">Team</span><span lang="zh-Hant">團隊</span></a>
+      <a href="#network"><span lang="en">Supporting network</span><span lang="zh-Hant">支持網絡</span></a>
+    </div>
+    <div>
+      <p class="foot-label"><span lang="en">Contact</span><span lang="zh-Hant">聯絡</span></p>
+      <a href="mailto:awava.hk@gmail.com">awava.hk@gmail.com</a>
+      <span><span lang="en">Hong Kong</span><span lang="zh-Hant">香港</span></span>
+    </div>
+    <div>
+      <p class="foot-label"><span lang="en">Next step</span><span lang="zh-Hant">下一步</span></p>
+      <p class="foot-text"><span lang="en">Join the early tester list and help shape the kit.</span><span lang="zh-Hant">加入早期測試名單，一起打造這套套件。</span></p>
+      <a class="btn btn-primary btn-sm" href="mailto:awava.hk@gmail.com?subject=AWAVA%20tester"><span lang="en">Become a tester</span><span lang="zh-Hant">成為測試用戶</span></a>
+      <p class="foot-label follow"><span lang="en">Follow AWAVA</span><span lang="zh-Hant">關注 AWAVA</span></p>
+      <a class="social" href="https://www.instagram.com/awava.hk/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="2.5" width="19" height="19" rx="5.5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4.4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.4" cy="6.6" r="1.35" fill="currentColor"/></svg></a>
+    </div>
+  </div>
+  <div class="wrap foot-bottom">
+    <span>© <span id="year">2026</span> AWAVA. <span lang="en">All rights reserved.</span><span lang="zh-Hant">版權所有。</span></span>
+    <span><span lang="en">Hong Kong · Water sport tech</span><span lang="zh-Hant">香港 · 水上運動科技</span></span>
   </div>
 </footer>
 <script src="main.js"></script>
