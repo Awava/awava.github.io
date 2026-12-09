@@ -174,10 +174,14 @@ h2.center { margin-inline: auto; text-align: center; }
 .tags li { padding: 4px 10px; border: 1px solid var(--line-2); border-radius: 999px; font-size: 12px; color: var(--muted); }
 .mentors { display: grid; grid-template-columns: 1fr 2fr; gap: 16px; margin-top: 16px; }
 .mentors > div { padding: 28px; border: 1px solid var(--line); }
-.mentors ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 16px 24px; }
-.mentors li { display: flex; flex-direction: column; }
+.mentors ul { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px 24px; }
+.mentor { display: flex; align-items: center; gap: 16px; }
+.mentor img, .mentor .initials { flex: none; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; object-position: 50% 25%; border: 2px solid var(--line-2); }
+.mentor .initials { display: grid; place-items: center; background: var(--bg-3); font-family: var(--head); font-weight: 600; font-size: 22px; color: var(--accent); }
+.mentor div { display: flex; flex-direction: column; }
 .mentors b { font-family: var(--head); font-weight: 600; font-size: 17px; }
-.mentors li span { font-size: 14px; color: var(--muted); }
+.mentor .aff { font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--accent); margin-top: 2px; }
+.mentor div > span:last-child { font-size: 14px; color: var(--muted); }
 
 /* Network */
 .network h2 { font-size: clamp(30px, 3.6vw, 48px); }
